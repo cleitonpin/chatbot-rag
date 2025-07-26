@@ -1,0 +1,23 @@
+// Better-T-Stack configuration file
+// safe to delete
+
+{
+  "$schema": "https://better-t-stack.dev/schema.json",
+  "version": "2.27.1",
+  "createdAt": "2025-07-26T22:25:27.519Z",
+  "database": "mongodb",
+  "orm": "mongoose",
+  "backend": "elysia",
+  "runtime": "bun",
+  "frontend": [],
+  "addons": [
+    "biome",
+    "husky"
+  ],
+  "examples": [],
+  "auth": false,
+  "packageManager": "bun",
+  "dbSetup": "none",
+  "api": "none",
+  "webDeploy": "none"
+}
