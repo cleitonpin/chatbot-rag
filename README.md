@@ -60,3 +60,9 @@ chatbot-rag/
 - `bun db:push`: Push schema changes to database
 - `bun db:studio`: Open database studio UI
 - `bun check`: Run Biome formatting and linting
+
+Componente Tecnologia Sugerida Responsabilidade
+Upload de Arquivos Cliente (Frontend) -> S3 Enviar o arquivo PDF para um bucket S3.
+Pipeline de Ingestão AWS Lambda + LangChain (Disparado por evento) Processar o PDF, criar embeddings e salvar o documento inteiro (texto + embedding) no MongoDB Atlas.
+Armazenamento MongoDB Atlas Armazenar permanentemente TUDO: os metadados do arquivo, os chunks de texto e os vetores correspondentes, tudo no mesmo lugar.
+Servidor de API Elysia + LangChain (Em tempo real) Receber perguntas, usar $vectorSearch para consultar o MongoDB Atlas e orquestrar a resposta do LLM.
